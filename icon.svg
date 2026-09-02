@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#F5EFE4"/>
+  <!-- Left ear -->
+  <path d="M 160 210 L 125 125 L 225 185 Z" fill="#9CB89A"/>
+  <path d="M 168 200 L 148 155 L 205 178 Z" fill="#D4E4D2"/>
+  <!-- Right ear -->
+  <path d="M 352 210 L 387 125 L 287 185 Z" fill="#9CB89A"/>
+  <path d="M 344 200 L 364 155 L 307 178 Z" fill="#D4E4D2"/>
+  <!-- Face -->
+  <circle cx="256" cy="285" r="120" fill="#9CB89A"/>
+  <!-- Eyes -->
+  <ellipse cx="210" cy="265" rx="13" ry="16" fill="#1F1F1F"/>
+  <ellipse cx="302" cy="265" rx="13" ry="16" fill="#1F1F1F"/>
+  <!-- Eye highlights -->
+  <circle cx="214" cy="260" r="4" fill="#FFFFFF"/>
+  <circle cx="306" cy="260" r="4" fill="#FFFFFF"/>
+  <!-- Nose -->
+  <path d="M 246 308 L 266 308 L 256 324 Z" fill="#C5704A"/>
+  <!-- Mouth -->
+  <path d="M 256 324 Q 244 342 232 334" stroke="#1F1F1F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 256 324 Q 268 342 280 334" stroke="#1F1F1F" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <line x1="176" y1="298" x2="136" y2="292" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="176" y1="312" x2="138" y2="318" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="336" y1="298" x2="376" y2="292" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="336" y1="312" x2="374" y2="318" stroke="#6B8A6B" stroke-width="3" stroke-linecap="round"/>
+</svg>
